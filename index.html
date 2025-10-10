@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - École de Développement Informatique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav>
+        <div class="container">
+            <a href="" class="logo">Campus<span>Connect</span></a>
+
+            <div class="burger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="navMenu">
+                <li><a href="./index.html" onclick="closeMenu()">Accueil</a></li>
+                <li><a href="./formations.html" onclick="closeMenu()">Formations</a></li>
+                <li><a href="./evenements.html" onclick="closeMenu()">Evenements</a></li>
+                <li><a href="./contact.html" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="accueil">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Passez de<span class="highlight"> l’idée </span>à la création</h1>
+                <p>Avec CampusConnect, transformez votre créativité en solutions digitales concrètes.
+Nos parcours sont conçus pour vous apprendre à coder, créer et collaborer comme un professionnel.</p>
+                <div class="hero-buttons">
+                    <a href="./formations.html" class="btn-primary">🚀 Explorer nos formations</a>
+                    <a href="./contact.html" class="btn-secondary">📞 Discuter avec nous</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="1.pg.jpg" alt="Campus Connect">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p>&copy; 2025 CampusConnect - École de Développement Informatique</p>
+        <p>Tous droits réservés | Mentions légales | Politique de confidentialité</p>
+    </footer>
+    <!-- ==================== burger menu  ==================== -->
+    <script>
+        function toggleMenu() {
+            var navMenu = document.getElementById('navMenu');
+            var burger = document.querySelector('.burger-menu');
+            navMenu.classList.toggle('active');
+            burger.classList.toggle('active');
+        }
+        function closeMenu() {
+            var navMenu = document.getElementById('navMenu');
+            var burger = document.querySelector('.burger-menu');
+            navMenu.classList.remove('active');
+            burger.classList.remove('active');
+        }
+    </script>
+</body>
+</html>

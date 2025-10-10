@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - École de Développement Informatique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ==================== NAVIGATION ==================== -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">Campus<span>Connect</span></a>
+            <div class="burger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="navMenu">
+               <!-- <img src=".//" width="20px" height="58px"> --> 
+                <li><a href="./index.html" onclick="closeMenu()">Accueil</a></li>
+                <li><a href="./formations.html" onclick="closeMenu()">Formations</a></li>
+                <li><a href="./evenements.html" onclick="closeMenu()">Evenements</a></li>
+                <li><a href="./contact.html" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+ <!-- ==================== FORMATIONS ==================== -->
+    <section id="formations">
+        <div class="section-header">
+            <span class="tag">🎓 Nos Programmes</span>
+            <h2>Formations d’excellence pour façonner votre avenir</h2>
+            <p>Chez CampusConnect, des parcours intensifs et pratiques vous préparent aux métiers les plus demandés du numérique, alliant théorie, projets concrets et accompagnement personnalisé.</p>
+        </div>
+        <div class="formations-grid">
+            <div class="formation-card">
+                <div class="image">
+                    <img src="web.pg.jpg" alt="Développement Web">
+                </div>
+                <div class="content">
+                    <span class="badge">6 mois</span>
+                    <h3>💻 Développement Web</h3>
+                    <p>Devenez développeur web full-stack et maîtrisez le web moderne en créant des applications performantes avec HTML, CSS, JavaScript, React et Node.js à travers des projets concrets..</p>
+                    <a href="index.html" class="learn-more">En savoir plus →</a>
+                </div>
+            </div>
+            <div class="formation-card">
+                <div class="image">
+                    <img src="mob.pg.jpg" alt="Développement Mobile">
+                </div>
+                <div class="content">
+                    <span class="badge">5 mois</span>
+                    <h3>📱 Développement Mobile</h3>
+                    <p>Créez des applications mobiles natives et hybrides pour iOS et Android avec React Native et Flutter, de la conception au déploiement, à travers des projets guidés.</p>
+                    <a href="index.html" class="learn-more">En savoir plus →</a>
+                </div>
+            </div>
+            <div class="formation-card">
+                <div class="image">
+                    <img src="ai.pg.jpg" alt="Intelligence Artificielle & Data Science">
+                </div>
+                <div class="content">
+                    <span class="badge">8 mois</span>
+                    <h3>🤖 Intelligence Artificielle & Data Science</h3>
+                    <p>Explorez l’IA et la Data Science : analysez les données, créez des modèles intelligents avec Python, Pandas et TensorFlow, et devenez un acteur de l’innovation numérique.</p>
+                    <a href="index.html" class="learn-more">En savoir plus →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+    <p>&copy; 2025 CampusConnect - École de Développement Informatique</p>
+    <p>Tous droits réservés | Mentions légales | Politique de confidentialité</p>
+</footer>
+
+<!-- ==================== burger menu  ==================== -->
+    <script>
+        function toggleMenu() {
+            var navMenu = document.getElementById('navMenu');
+            var burger = document.querySelector('.burger-menu');
+            navMenu.classList.toggle('active');
+            burger.classList.toggle('active');
+        }
+        function closeMenu() {
+            var navMenu = document.getElementById('navMenu');
+            var burger = document.querySelector('.burger-menu');
+            navMenu.classList.remove('active');
+            burger.classList.remove('active');
+        }
+    </script>
+
+</body>
+</html>
